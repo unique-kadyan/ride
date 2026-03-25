@@ -1,0 +1,14 @@
+{
+  "name": "@enjoy/shared",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "types": "index.ts",
+  "peerDependencies": {
+    "react": "18.3.1",
+    "react-native": "0.76.5",
+    "@react-native-async-storage/async-storage": "^2.1.0",
+    "@react-native-community/netinfo": "^11.4.1",
+    "axios": "^1.7.9",
+    "expo-location": "~18.0.0"
+  }
+}

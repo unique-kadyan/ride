@@ -1,0 +1,10 @@
+# Environment
+.env
+*.env.local
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/

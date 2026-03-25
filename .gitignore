@@ -1,0 +1,44 @@
+# Build output
+**/target/
+**/build/
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Claude
+.claude/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Gradle
+.gradle/
+
+# Misc
+dist/
+*.tgz
